@@ -1,0 +1,10 @@
+name,last_name,car_id,phone_number,email
+Popescu,Ion,24,0754728096,popescu.ion@gmail.com
+Ionescu,Maria,23,0754728096,maria.ionescu@yahoo.com
+Georgescu,Andrei,247,0754728096,andrei.geo@gmail.com
+Vasilescu,Elena,1,0754728096,elena.v@hotmail.com
+Constantinescu,Mihai,123,0754728096,mihai.const@gmail.com
+Popescu,Florin,111,0754728096,florin@gmail.com
+Iulian,Cozma,3,0754728096,iulian@gmail.com
+Andrei,Constantin,7,075427649,andrei@gmail.com
+Andrei,Cozma,2,09787341237,cozam@gmail.com

@@ -1,0 +1,13 @@
+car_id,name,price,year,engine,available
+1,BMW,120$/Day,2018,2.0,1
+2,Mercedes,150$/Day,2020,3.0,0
+3,Audi,130$/Day,2019,2.5,0
+4,Volkswagen,100,2017,2.0,1
+5,Toyota,85$/Day,2021,2.5,0
+6,Honda,95$/Day,2020,2.0,1
+7,Ford,180$/Day,2022,5.0,0
+8,Chevrolet,80$/Day,2019,1.5,1
+9,Hyundai,75$/Day,2021,2.5,1
+10,Mazda,100$/Day,2020,2.5,1
+11,Jeep,15$/Day,2000,2.0,1
+12,Audi,120$/Day,2018,2.0,1
